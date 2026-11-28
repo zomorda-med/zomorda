@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>سياسة الخصوصية | زمردة</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'><path d='M13 5h14l8 10-15 20L5 15l8-10z' fill='%23064537'/><path d='M13 5l7 10 7-10M5 15h30M20 15v20' stroke='%23F7F9F8' stroke-opacity='.55' stroke-width='1.3'/><path d='M13 5h14l-7 10-7-10z' fill='%23C9A65D'/></svg>">
+<style>
+:root{--e900:#042e24;--e800:#064537;--e700:#0a5c49;--e600:#139675;--gold:#C9A65D;--ink:#1d2b26;--soft:#4c5f57;--bg:#F7F9F8;--e50:#eef7f3;--e100:#e2f2ec}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9}
+a{color:var(--e700)}
+button{font:inherit;cursor:pointer;border:0;background:none}
+nav{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px;background:rgba(247,249,248,.92);backdrop-filter:blur(10px);border-bottom:1px solid rgb(29 43 38/.08)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand-name{font-size:22px;font-weight:800;color:var(--e800)}
+[dir=ltr] .brand-name{letter-spacing:.06em}
+.brand-tag{font-size:11.5px;font-weight:600;color:var(--gold);display:block;line-height:1.3}
+.links{display:flex;gap:4px}
+.links a{font-size:14.5px;font-weight:600;color:var(--soft);padding:8px 10px;border-radius:8px;text-decoration:none}
+.links a:hover{background:var(--e50);color:var(--e700)}
+.nav-actions{display:flex;align-items:center;gap:8px;flex:none}
+.lang-btn{font-size:13.5px;font-weight:700;color:var(--e700);border:1.5px solid var(--e100);background:#fff;border-radius:999px;padding:7px 16px}
+.lang-btn:hover{background:var(--e50)}
+.burger{display:none;flex-direction:column;justify-content:center;align-items:center;gap:5px;width:42px;height:42px;border-radius:10px;border:1px solid rgb(29 43 38/.14);background:#fff}
+.burger span{display:block;width:20px;height:2px;background:var(--e800);border-radius:2px;transition:transform .2s,opacity .2s}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.burger.open span:nth-child(2){opacity:0}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+@media(max-width:640px){
+  nav{padding:10px 16px}
+  .brand-tag{display:none}
+  .burger{display:flex}
+  .links{position:absolute;top:100%;inset-inline:0;display:none;flex-direction:column;gap:2px;background:#fff;border-bottom:1px solid rgb(29 43 38/.1);padding:10px 16px 16px;box-shadow:0 16px 30px rgb(4 46 36/.14)}
+  .links.open{display:flex}
+  .links a{padding:11px 12px;font-size:15.5px}
+}
+@media(min-width:641px){.links{display:flex !important}}
+main{max-width:820px;margin:0 auto;padding:44px 24px 60px}
+h1{font-size:clamp(24px,4vw,32px);font-weight:800;color:var(--e800);margin-bottom:8px}
+.updated{font-size:13.5px;color:var(--gold);font-weight:700;margin-bottom:26px}
+h2{font-size:18.5px;font-weight:800;color:var(--e800);margin:26px 0 8px}
+p,li{font-size:15px;color:var(--soft)}
+ul{padding-inline-start:22px;margin:8px 0}
+li{margin-bottom:4px}
+.note{margin-top:34px;padding:14px 18px;background:var(--e50);border:1px solid #d7ebe2;border-radius:12px;font-size:14px;color:var(--e800);font-weight:600}
+footer{padding:28px 24px;background:linear-gradient(160deg,var(--e900),#021f17);color:rgb(244 250 247/.75);text-align:center;font-size:13.5px}
+footer a{color:var(--gold);text-decoration:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="brand" href="index.html">
+    <svg width="32" height="32" viewBox="0 0 40 40" fill="none" aria-hidden="true"><defs><linearGradient id="zgem1" x1="6" y1="4" x2="34" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#1aab84"/><stop offset="1" stop-color="#064537"/></linearGradient></defs><path d="M13 5h14l8 10-15 20L5 15l8-10z" fill="url(#zgem1)"/><path d="M13 5l7 10 7-10M5 15h30M20 15v20" stroke="#F7F9F8" stroke-opacity=".55" stroke-width="1.3"/><path d="M13 5h14l-7 10-7-10z" fill="#C9A65D"/></svg>
+    <span><span class="brand-name" data-i18n="brand">زمردة</span><span class="brand-tag" data-i18n="tagline">كفاءات طبية بلا حدود</span></span>
+  </a>
+  <div class="links" id="navlinks">
+    <a href="index.html" data-i18n="nav_home">الرئيسية</a>
+    <a href="index.html#register" data-i18n="nav_register">سجّل الآن</a>
+    <a href="terms.html" data-i18n="nav_terms">الشروط والأحكام</a>
+  </div>
+  <div class="nav-actions">
+    <button type="button" class="lang-btn" id="langbtn">English</button>
+    <button type="button" class="burger" id="burger" aria-label="القائمة" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</nav>
+
+<main>
+  <h1 data-i18n="title">سياسة الخصوصية</h1>
+  <p class="updated" data-i18n="updated">نسخة أولية بانتظار المراجعة القانونية</p>
+
+  <p data-i18n="intro">توضح هذه الصفحة كيفية تعامل موقع زمردة مع البيانات التي ترسلها عبر نماذج التسجيل الخاصة بالأطباء والمنشآت الصحية.</p>
+
+  <h2 data-i18n="c_h">البيانات التي نجمعها</h2>
+  <p data-i18n="c_p">نجمع فقط البيانات اللازمة لغرض الترشيح والتوظيف، وهي:</p>
+  <ul>
+    <li data-i18n="c_l1">من الأطباء: الاسم، التخصص، الدرجة العلمية، سنوات الخبرة، الدولة والمدينة، رقم الجوال، البريد الإلكتروني، حالة التصنيف السعودي، وأي ملاحظات تختار إضافتها.</li>
+    <li data-i18n="c_l2">من المنشآت الصحية: اسم المنشأة والمدينة، اسم مسؤول التواصل ومنصبه، رقم الجوال، البريد الإلكتروني، والتخصصات والعدد المطلوب.</li>
+  </ul>
+
+  <h2 data-i18n="u_h">كيف نستخدم البيانات</h2>
+  <ul>
+    <li data-i18n="u_l1">مراجعة بيانات الأطباء وترشيحهم للمنشآت الصحية المناسبة.</li>
+    <li data-i18n="u_l2">التواصل معك بشأن طلبك أو تسجيلك.</li>
+    <li data-i18n="u_l3">لا نستخدم بياناتك لأي غرض آخر غير مصرح به.</li>
+  </ul>
+
+  <h2 data-i18n="s_h">مشاركة البيانات</h2>
+  <ul>
+    <li data-i18n="s_l1">بإرسالك النموذج، فأنت توافق على مشاركة بياناتك مع المنشآت الصحية لغرض الترشيح والتوظيف فقط.</li>
+    <li data-i18n="s_l2">لا نبيع بياناتك ولا نشاركها مع أي طرف لأغراض تسويقية أو غير مصرح بها.</li>
+    <li data-i18n="s_l3">تُرسل النماذج عبر مزود نماذج خارجي (Forminit) الذي يوصل محتوى النموذج إلى بريد فريق زمردة.</li>
+  </ul>
+
+  <h2 data-i18n="r_h">الاحتفاظ بالبيانات</h2>
+  <p data-i18n="r_p">نحتفظ ببياناتك ما دامت لازمة لغرض الترشيح والتواصل، ويمكنك طلب حذفها في أي وقت.</p>
+
+  <h2 data-i18n="y_h">حقوقك</h2>
+  <p data-i18n="y_p">يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها، وكذلك تقديم أي شكوى تتعلق بالخصوصية، وذلك عبر البريد: <a href="mailto:f9224442@gmail.com"><bdi>f9224442@gmail.com</bdi></a>.</p>
+
+  <div class="note" data-i18n="note">هذه النسخة أولية وقيد المراجعة القانونية، وقد تُحدَّث دون إشعار مسبق.</div>
+</main>
+
+<footer>
+  <span data-i18n="f_line">زمردة · كفاءات طبية بلا حدود</span> · <a href="mailto:f9224442@gmail.com"><bdi>f9224442@gmail.com</bdi></a> · <a href="terms.html" data-i18n="f_terms">الشروط والأحكام</a>
+</footer>
+
+<script>
+(function () {
+  var T = {
+    ar: {
+      doc: 'سياسة الخصوصية | زمردة', menu: 'القائمة', brand: 'زمردة', tagline: 'كفاءات طبية بلا حدود',
+      nav_home: 'الرئيسية', nav_register: 'سجّل الآن', nav_terms: 'الشروط والأحكام',
+      title: 'سياسة الخصوصية', updated: 'نسخة أولية بانتظار المراجعة القانونية',
+      intro: 'توضح هذه الصفحة كيفية تعامل موقع زمردة مع البيانات التي ترسلها عبر نماذج التسجيل الخاصة بالأطباء والمنشآت الصحية.',
+      c_h: 'البيانات التي نجمعها', c_p: 'نجمع فقط البيانات اللازمة لغرض الترشيح والتوظيف، وهي:',
+      c_l1: 'من الأطباء: الاسم، التخصص، الدرجة العلمية، سنوات الخبرة، الدولة والمدينة، رقم الجوال، البريد الإلكتروني، حالة التصنيف السعودي، وأي ملاحظات تختار إضافتها.',
+      c_l2: 'من المنشآت الصحية: اسم المنشأة والمدينة، اسم مسؤول التواصل ومنصبه، رقم الجوال، البريد الإلكتروني، والتخصصات والعدد المطلوب.',
+      u_h: 'كيف نستخدم البيانات',
+      u_l1: 'مراجعة بيانات الأطباء وترشيحهم للمنشآت الصحية المناسبة.',
+      u_l2: 'التواصل معك بشأن طلبك أو تسجيلك.',
+      u_l3: 'لا نستخدم بياناتك لأي غرض آخر غير مصرح به.',
+      s_h: 'مشاركة البيانات',
+      s_l1: 'بإرسالك النموذج، فأنت توافق على مشاركة بياناتك مع المنشآت الصحية لغرض الترشيح والتوظيف فقط.',
+      s_l2: 'لا نبيع بياناتك ولا نشاركها مع أي طرف لأغراض تسويقية أو غير مصرح بها.',
+      s_l3: 'تُرسل النماذج عبر مزود نماذج خارجي (Forminit) الذي يوصل محتوى النموذج إلى بريد فريق زمردة.',
+      r_h: 'الاحتفاظ بالبيانات', r_p: 'نحتفظ ببياناتك ما دامت لازمة لغرض الترشيح والتواصل، ويمكنك طلب حذفها في أي وقت.',
+      y_h: 'حقوقك', y_p: 'يحق لك طلب الاطلاع على بياناتك أو تصحيحها أو حذفها، وكذلك تقديم أي شكوى تتعلق بالخصوصية، وذلك عبر البريد: <a href="mailto:f9224442@gmail.com"><bdi>f9224442@gmail.com</bdi></a>.',
+      note: 'هذه النسخة أولية وقيد المراجعة القانونية، وقد تُحدَّث دون إشعار مسبق.',
+      f_line: 'زمردة · كفاءات طبية بلا حدود', f_terms: 'الشروط والأحكام'
+    },
+    en: {
+      doc: 'Privacy Policy | Zomorda', menu: 'Menu', brand: 'ZOMORODA', tagline: 'Medical talent without borders',
+      nav_home: 'Home', nav_register: 'Register', nav_terms: 'Terms & Conditions',
+      title: 'Privacy Policy', updated: 'Initial version pending legal review',
+      intro: 'This page explains how the Zomorda website handles the data you send through the doctor and healthcare facility registration forms.',
+      c_h: 'The data we collect', c_p: 'We collect only the data needed for nomination and recruitment purposes:',
+      c_l1: 'From doctors: name, specialty, degree, years of experience, country and city, mobile number, email, Saudi classification status, and any notes you choose to add.',
+      c_l2: 'From healthcare facilities: facility name and city, contact person name and position, mobile number, email, and the required specialties and headcount.',
+      u_h: 'How we use the data',
+      u_l1: 'Reviewing doctor profiles and nominating them to suitable healthcare facilities.',
+      u_l2: 'Contacting you about your request or registration.',
+      u_l3: 'We do not use your data for any other unauthorized purpose.',
+      s_h: 'Data sharing',
+      s_l1: 'By submitting the form, you consent to sharing your data with healthcare facilities for nomination and recruitment purposes only.',
+      s_l2: 'We do not sell your data or share it with any party for marketing or unauthorized purposes.',
+      s_l3: 'Forms are sent through an external form provider (Forminit) that delivers the form content to the Zomorda team\'s email.',
+      r_h: 'Data retention', r_p: 'We keep your data as long as it is needed for nomination and communication, and you can ask for it to be deleted at any time.',
+      y_h: 'Your rights', y_p: 'You may request to access, correct, or delete your data, and submit any privacy-related complaint, via email: <a href="mailto:f9224442@gmail.com"><bdi>f9224442@gmail.com</bdi></a>.',
+      note: 'This is an initial version under legal review and may be updated without prior notice.',
+      f_line: 'Zomorda · Medical talent without borders', f_terms: 'Terms & Conditions'
+    }
+  };
+  var LANG = 'ar';
+  try { LANG = localStorage.getItem('zm-lang') || 'ar'; } catch (e) {}
+  if (LANG !== 'ar' && LANG !== 'en') LANG = 'ar';
+  var langBtn = document.getElementById('langbtn');
+  var burger = document.getElementById('burger');
+  var navlinks = document.getElementById('navlinks');
+  function applyLang(l) {
+    LANG = l;
+    document.documentElement.lang = l;
+    document.documentElement.dir = l === 'ar' ? 'rtl' : 'ltr';
+    document.title = T[l].doc;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var k = els[i].getAttribute('data-i18n');
+      if (T[l][k] !== undefined) els[i].innerHTML = T[l][k];
+    }
+    langBtn.textContent = l === 'ar' ? 'English' : 'عربي';
+    burger.setAttribute('aria-label', T[l].menu);
+    try { localStorage.setItem('zm-lang', l); } catch (e) {}
+  }
+  langBtn.addEventListener('click', function () { applyLang(LANG === 'ar' ? 'en' : 'ar'); });
+  burger.addEventListener('click', function () {
+    var open = navlinks.classList.toggle('open');
+    burger.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navlinks.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { navlinks.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+  });
+  if (LANG !== 'ar') applyLang(LANG);
+})();
+</script>
+</body>
+</html>
