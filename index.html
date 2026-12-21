@@ -119,6 +119,14 @@ textarea{resize:vertical}
 .msg a{color:var(--e700);text-decoration:underline}
 .hidden{display:none}
 
+.vac-card{display:block;background:#fff;border:1px solid rgb(29 43 38/.09);border-radius:16px;padding:20px 22px;box-shadow:0 2px 10px rgb(4 46 36/.05);max-width:620px;transition:box-shadow .15s,transform .15s}
+.vac-card:hover{box-shadow:0 8px 24px rgb(4 46 36/.12);transform:translateY(-1px)}
+.vac-top{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.vac-pill{font-size:12px;font-weight:800;color:#fff;background:var(--e600);border-radius:999px;padding:3px 12px}
+.vac-city{font-size:13.5px;font-weight:600;color:var(--soft)}
+.vac-title{display:block;font-size:19px;font-weight:800;color:var(--e800);margin-bottom:4px}
+.vac-meta{display:block;font-size:14px;color:var(--soft);line-height:1.8}
+.vac-more{display:inline-block;margin-top:10px;font-size:14px;font-weight:700;color:var(--e700)}
 footer{margin-top:20px;padding:40px 24px 34px;background:linear-gradient(160deg,var(--e900),#021f17);color:rgb(244 250 247/.85);text-align:center}
 .f-brand{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:6px}
 .f-name{font-size:21px;font-weight:800;color:#fff}
@@ -143,6 +151,7 @@ footer{margin-top:20px;padding:40px 24px 34px;background:linear-gradient(160deg,
   <div class="links" id="navlinks">
     <a href="#specialties" data-i18n="nav_specialties">التخصصات</a>
     <a href="#how" data-i18n="nav_how">كيف نعمل</a>
+    <a href="jobs.html" data-i18n="nav_jobs">الوظائف</a>
     <a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a>
     <a href="#register" data-i18n="nav_register">سجّل الآن</a>
     <a href="#contact" data-i18n="nav_contact">تواصل</a>
@@ -179,6 +188,17 @@ footer{margin-top:20px;padding:40px 24px 34px;background:linear-gradient(160deg,
     <span data-i18n="trust3">تخصصات طبية متنوعة</span>
   </div>
 </div>
+
+<section class="tint" id="vacancies"><div class="wrap">
+  <h2 data-i18n="vac_h">وظائف متاحة الآن</h2>
+  <p class="lead" data-i18n="vac_lead">فرص مفتوحة في المملكة العربية السعودية. التفاصيل وطريقة التقديم في صفحة الوظائف.</p>
+  <a class="vac-card" href="jobs.html">
+    <span class="vac-top"><span class="vac-pill" data-i18n="vac_new">جديد</span><span class="vac-city" data-i18n="vac_1_loc">القطيف، السعودية</span></span>
+    <span class="vac-title" data-i18n="vac_1_t">استشاري جراحة عامة</span>
+    <span class="vac-meta" data-i18n="vac_1_m">خبرة في جراحات المناظير · نقل كفالة داخل المملكة</span>
+    <span class="vac-more" data-i18n="vac_more">تفاصيل الوظيفة ←</span>
+  </a>
+</div></section>
 
 <section id="specialties"><div class="wrap">
   <h2 data-i18n="spec_h">التخصصات الطبية</h2>
@@ -330,7 +350,10 @@ footer{margin-top:20px;padding:40px 24px 34px;background:linear-gradient(160deg,
   var T = {
     ar: {
       title: 'زمردة | كفاءات طبية بلا حدود', menu: 'القائمة', brand: 'زمردة', tagline: 'كفاءات طبية بلا حدود',
-      nav_specialties: 'التخصصات', nav_how: 'كيف نعمل', nav_faq: 'الأسئلة الشائعة', nav_register: 'سجّل الآن', nav_contact: 'تواصل',
+      nav_specialties: 'التخصصات', nav_how: 'كيف نعمل', nav_jobs: 'الوظائف', nav_faq: 'الأسئلة الشائعة', nav_register: 'سجّل الآن', nav_contact: 'تواصل',
+      vac_h: 'وظائف متاحة الآن', vac_lead: 'فرص مفتوحة في المملكة العربية السعودية. التفاصيل وطريقة التقديم في صفحة الوظائف.',
+      vac_new: 'جديد', vac_1_t: 'استشاري جراحة عامة', vac_1_loc: 'القطيف، السعودية',
+      vac_1_m: 'خبرة في جراحات المناظير · نقل كفالة داخل المملكة', vac_more: 'تفاصيل الوظيفة ←',
       eyebrow: 'كفاءات طبية بلا حدود', h1: 'مستقبلك الطبي يبدأ من هنا',
       hero_sub: 'نربط الكفاءات الطبية المصرية بالمؤسسات الصحية في المملكة العربية السعودية، ونساعدك على الوصول إلى الفرصة المهنية المناسبة لتخصصك وخبرتك.',
       cta_doctor: 'أنا طبيب', cta_facility: 'أنا منشأة طبية',
@@ -379,7 +402,10 @@ footer{margin-top:20px;padding:40px 24px 34px;background:linear-gradient(160deg,
     },
     en: {
       title: 'Zomorda | Medical talent without borders', menu: 'Menu', brand: 'ZOMORODA', tagline: 'Medical talent without borders',
-      nav_specialties: 'Specialties', nav_how: 'How we work', nav_faq: 'FAQ', nav_register: 'Register', nav_contact: 'Contact',
+      nav_specialties: 'Specialties', nav_how: 'How we work', nav_jobs: 'Jobs', nav_faq: 'FAQ', nav_register: 'Register', nav_contact: 'Contact',
+      vac_h: 'Open vacancies', vac_lead: 'Current openings in Saudi Arabia. Full details and how to apply are on the jobs page.',
+      vac_new: 'New', vac_1_t: 'General Surgery Consultant', vac_1_loc: 'Qatif, Saudi Arabia',
+      vac_1_m: 'Laparoscopic surgery experience · Sponsorship transfer within the Kingdom', vac_more: 'View vacancy →',
       eyebrow: 'Medical talent without borders', h1: 'Your medical future starts here',
       hero_sub: 'We connect Egyptian medical talent with healthcare institutions in Saudi Arabia and help you reach the right career opportunity for your specialty and experience.',
       cta_doctor: "I'm a doctor", cta_facility: "I'm a healthcare facility",
